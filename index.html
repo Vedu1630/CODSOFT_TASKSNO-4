@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Discover Your Next Favorite Movie</title>
+    <meta name="description" content="A simple recommendation system that suggests movies based on your preferred genres.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>CineMatch</h1>
+            <p>Select your favorite genres and let our content-based recommendation engine find the perfect movies for you.</p>
+            
+            <div class="genre-selector" id="genre-container">
+                <!-- Genres will be injected here via JS -->
+            </div>
+            
+            <button id="recommend-btn" class="primary-btn">Get Recommendations</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="recommendations-section">
+            <h2 id="section-title">Top Picks For You</h2>
+            <div class="movie-grid" id="movie-grid">
+                <!-- Movie cards will be injected here via JS -->
+            </div>
+            <div id="empty-state" class="empty-state hidden">
+                <p>No movies match all your selected preferences perfectly, but here are some close matches!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CineMatch Recommendation System</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
